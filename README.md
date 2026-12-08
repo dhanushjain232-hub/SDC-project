@@ -1,3 +1,4 @@
+
 # Shadow Message Cipher
 
 Shadow Message Cipher is a production-grade React + TypeScript secure messaging application designed for encrypted, short-lived communication. 
@@ -530,3 +531,6 @@ A: To enable Camera and Microphone access over a local network, the Vite dev ser
 ## License
 
 This project is licensed under the MIT License. See the LICENSE file for details.
+
+# SDC-project
+
